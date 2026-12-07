@@ -1,0 +1,8 @@
+title: Mesh Net Webpage
+description: Project Echo 26 - Mesh Net
+url: "https://project-echo-26.github.io"
+baseurl: "/Mesh_Net_Webpage"
+remote_theme: just-the-docs/just-the-docs
+plugins:
+  - jekyll-remote-theme
+search_enabled: true
