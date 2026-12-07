@@ -24,7 +24,7 @@ nav_order: 2
 
 <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
-    <h3>Trinity Woods<h3>
+    <h3>Trinity Woods</h3>
     <p><strong>Role:</strong> Backend Developer & Documentation</p>
     <p><a href="mailto:name1@example.com">twoods63@students.kennesaw.edu</a></p>
   </div>
