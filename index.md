@@ -9,6 +9,46 @@ permalink: /
 
 Welcome to the Project Echo 26 Mesh Net project site.
 
+## Team
+
+<div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+
+  <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
+    <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
+    <h3>Gavin Ebel</h3>
+    <p><strong>Role:</strong> Backend & Web Developer</p>
+    <p><a href="gebel@students.kennesaw.edu">gebel@students.kennesaw.edu</a></p>
+  </div>
+
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
+    <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
+    <h3>Justin Puterbaugh</h3>
+    <p><strong>Role:</strong> Backend & Frontend Developer</p>
+    <p><a href="jupterba@students.kennesaw.edu">jupterba@students.kennesaw.edu</a></p>
+</div>
+
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
+    <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
+    <h3>Trinity Woods</h3>
+    <p><strong>Role:</strong> Backend Developer & Documentation</p>
+    <p><a href="twoods63@students.kennesaw.edu">twoods63@students.kennesaw.edu</a></p>
+  </div>
+
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
+    <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
+    <h3>Ulrich Batanado</h3>
+    <p><strong>Role:</strong> Backend Developer</p>
+    <p><a href="ubatanad@students.kennesaw.edu">ubatanad@students.kennesaw.edu</a></p>
+  </div>
+
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 220px;">
+    <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
+    <h3>Bryan Agamu</h3>
+    <p><strong>Role:</strong> Backend Developer</p>
+    <p><a href="aagamu@students.kennesaw.edu">aagamu@students.kennesaw.edu</a></p>
+  </div>
+</div>
+
 ## Overview
 
 Replace this text with a short description of the project.
