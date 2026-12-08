@@ -18,7 +18,6 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <h3>Gavin Ebel</h3>
     <p><strong>Role:</strong></p>
     <p>Backend & Web Developer</p>
-    <p><strong>Role:</strong> Backend & Web Developer</p>
     <p><a href="gebel@students.kennesaw.edu">gebel@students.kennesaw.edu</a></p>
     <p><a href="https://github.com/Gav0822">Github</a></p>
   </div>
