@@ -5,9 +5,9 @@ nav_order: 1
 permalink: /
 ---
 
-# Mesh Net
+# Home
 
-Welcome to the Project Echo 26 Mesh Net project site.
+Distributed Mesh Network & Node Handoff developed by the ANDY 8 Green Team.
 
 ## Team
 
@@ -48,7 +48,3 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <p style="margin: 0.15rem 0;"><strong>Github: </strong><a href="https://github.com/USERNAME">USERNAME</a></p>
   </div>
 </div>
-
-## Overview
-
-Replace this text with a short description of the project.
