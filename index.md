@@ -9,7 +9,7 @@ permalink: /
 
 <div>
     <p>Distributed Mesh Network & Node Handoff developed by the ANDY 8 Green Team for CS4850 Senior Project.</p>
-    <p>Project Github: <a href="https://github.com/Project-Echo-26/ProjectEcho">Echo Project</p>
+    <p>Project Github: <a href="https://github.com/Project-Echo-26/ProjectEcho">Echo Project</a></p>
 </div>
 
 ## Team
