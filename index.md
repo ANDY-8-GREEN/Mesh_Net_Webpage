@@ -13,42 +13,48 @@ Welcome to the Project Echo 26 Mesh Net project site.
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
 
-  <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;">
+  <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Gavin Ebel</h3>
+    <p><strong>Role:</strong></p>
+    <p>Backend & Web Developer</p>
     <p><strong>Role:</strong> Backend & Web Developer</p>
     <p><a href="gebel@students.kennesaw.edu">gebel@students.kennesaw.edu</a></p>
     <p><a href="https://github.com/Gav0822">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Justin Puterbaugh</h3>
-    <p><strong>Role:</strong> Backend & Frontend Developer</p>
+    <p><strong>Role:</strong></p>
+    <p>Backend & Frontend Developer</p>
     <p><a href="jupterba@students.kennesaw.edu">jupterba@students.kennesaw.edu</a></p>
     <p><a href="https://github.com/Jputerbaugh">Github</a></p>
 </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;  text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Trinity Woods</h3>
-    <p><strong>Role:</strong> Backend Developer & Documentation</p>
+    <p><strong>Role:</strong></p>
+    <p>Backend Developer & Documentation</p>
     <p><a href="twoods63@students.kennesaw.edu">twoods63@students.kennesaw.edu</a></p>
     <p><a href="https://github.com/twoods63">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Ulrich Batanado</h3>
-    <p><strong>Role:</strong> Backend Developer</p>
+    <p><strong>Role:</strong></p>
+    <p>Backend Developer</p>
     <p><a href="ubatanad@students.kennesaw.edu">ubatanad@students.kennesaw.edu</a></p>
     <p><a href="https://github.com/siccricc">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Bryan Agamu</h3>
-    <p><strong>Role:</strong> Backend Developer</p>
+    <p><strong>Role:</strong></p>
+    <p>Backend Developer</p>
     <p><a href="aagamu@students.kennesaw.edu">aagamu@students.kennesaw.edu</a></p>
   </div>
 </div>
