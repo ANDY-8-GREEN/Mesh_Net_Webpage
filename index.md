@@ -48,6 +48,6 @@ permalink: /
     <h3 style="text-align: center;">Bryan Agamu</h3>
     <p style="margin: 0.15rem 0;"><strong>Role: </strong>Backend Developer</p>
     <p style="margin: 0.15rem 0;"><strong>Email: </strong><a href="mailto:aagamu@students.kennesaw.edu">aagamu@students.kennesaw.edu</a></p>
-    <p style="margin: 0.15rem 0;"><strong>Github: </strong><a href="https://github.com/USERNAME">USERNAME</a></p>
+    <p style="margin: 0.15rem 0;"><strong>Github: </strong><a href="https://github.com/jxc2000-b">jxc2000-b</a></p>
   </div>
 </div>
