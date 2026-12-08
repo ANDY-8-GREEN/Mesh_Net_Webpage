@@ -11,7 +11,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
 
 ## Team
 
-<div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
+<div markdown="0" style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
   <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 340px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Gavin Ebel">
     <h3 style="text-align: center;">Gavin Ebel</h3>
