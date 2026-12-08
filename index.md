@@ -7,7 +7,7 @@ permalink: /
 
 # Home
 
-Distributed Mesh Network & Node Handoff developed by the ANDY 8 Green Team.
+Distributed Mesh Network & Node Handoff developed by the ANDY 8 Green Team for CS4850 Senior Project.
 
 ## Team
 
