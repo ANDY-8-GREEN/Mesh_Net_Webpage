@@ -16,10 +16,10 @@ Welcome to the Project Echo 26 Mesh Net project site.
   <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Gavin Ebel</h3>
-    <p style="margin: 0.25rem 0;><strong>Role:</strong></p>
-    <p style="margin: 0.25rem 0;>Backend & Web Developer</p>
-    <p style="margin: 0.25rem 0;><a href="gebel@students.kennesaw.edu">gebel@students.kennesaw.edu</a></p>
-    <p style="margin: 0.25rem 0;><a href="https://github.com/Gav0822">Github</a></p>
+    <p style="margin: 0.15rem 0;><strong>Role:</strong></p>
+    <p style="margin: 0.15rem 0;>Backend & Web Developer</p>
+    <p style="margin: 0.15rem 0;><a href="gebel@students.kennesaw.edu">gebel@students.kennesaw.edu</a></p>
+    <p style="margin: 0.15rem 0;><a href="https://github.com/Gav0822">Github</a></p>
   </div>
 
 <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 360px; text-align: center;">
