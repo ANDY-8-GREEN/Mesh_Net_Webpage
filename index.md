@@ -13,7 +13,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
 
 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem;">
 
-  <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 240px;">
+  <div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 320px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Gavin Ebel</h3>
     <p><strong>Role:</strong> Backend & Web Developer</p>
@@ -21,7 +21,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <p><a href="https://github.com/Gav0822">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 240px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 320px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Justin Puterbaugh</h3>
     <p><strong>Role:</strong> Backend & Frontend Developer</p>
@@ -29,7 +29,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <p><a href="https://github.com/Jputerbaugh">Github</a></p>
 </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 240px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 320px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Trinity Woods</h3>
     <p><strong>Role:</strong> Backend Developer & Documentation</p>
@@ -37,7 +37,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <p><a href="https://github.com/twoods63">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 240px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 320px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Ulrich Batanado</h3>
     <p><strong>Role:</strong> Backend Developer</p>
@@ -45,7 +45,7 @@ Welcome to the Project Echo 26 Mesh Net project site.
     <p><a href="https://github.com/siccricc">Github</a></p>
   </div>
 
-<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 240px;">
+<div style="border: 1px solid #ccc; border-radius: 8px; padding: 1rem; width: 320px;">
     <img src="{{ '/assets/team/name1.jpg' | relative_url }}" width="100%" alt="Name 1">
     <h3>Bryan Agamu</h3>
     <p><strong>Role:</strong> Backend Developer</p>
